@@ -1,7 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { useRef } from "react";
 import LandingPage from "./pages/LandingPage";
-import Quiz from "./components/quiz";
+import Quiz from "./components/Quiz";
 import Questions from "./components/Questions";
 import Result from "./components/Result";
 import ScrollToTop from "./components/ScrollToTop";
