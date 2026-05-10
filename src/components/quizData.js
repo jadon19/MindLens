@@ -163,7 +163,7 @@ Then a woman's voice whispered from somewhere in the fog:
             answer: "The mountain remembers every visitor"
         }
     ]
-},"Focus Trial": {
+},"Brain Burn" : {
     time: 10,
 
     challenge: `
@@ -220,7 +220,7 @@ Only a single black glove remained on the piano bench.
     ]
 },
 
-"Mind Maze": {
+"Story Scout": {
     time: 15,
 
     challenge: `
@@ -291,7 +291,7 @@ In complete darkness, footsteps echoed above them even though nobody had climbed
     ]
 },
 
-"Memory Master": {
+"Lore Master": {
     time: 30,
 
     challenge: `
